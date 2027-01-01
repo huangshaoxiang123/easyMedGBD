@@ -4,7 +4,7 @@
     "easyMedGBD v", ver, " (Community Preview Edition) | IHME GBD 2023 / 2021 Modeling & SCI Visualization\n",
     "Free preview ready: data(gbd_demo_data) + read_gbd() + gbd_filter()\n",
     "Explore all 37 functions: show_easyMedGBD_functions() | Full Edition: gbd_license_plans()\n",
-    "Full Edition (Single-Tier Perpetual Offline License) -> WeChat: yuexin554839"
+    "Full Edition (Single-Tier Perpetual License) -> WeChat: yuexin554839"
   )
 }
 
@@ -17,14 +17,14 @@ gbd_license_plans <- function() {
     product = "easyMedGBD",
     version = "1.0.0",
     wechat = "yuexin554839",
-    mode = "offline-ed25519-perpetual-single-tier",
+    mode = "perpetual-single-tier",
     github = "https://github.com/huangshaoxiang123/easyMedGBD"
   )
   message(
     "\n================ easyMedGBD 版本与授权说明 ================\n",
     "1. Community Preview (GitHub 免费体验版)：\n",
     "   内置合成示例数据 gbd_demo_data + read_gbd() 读取拆分 + gbd_filter() 筛选 + 37 项函数目录速查。\n",
-    "2. easyMedGBD 完整正式版（统一单档永久全功能，纯本地离线 Ed25519 验签，无需联网）：\n",
+    "2. easyMedGBD 完整正式版（统一单档永久全功能授权，不拆档位）：\n",
     "   内置 2023/2021 SDI、标准人口权重、204 国地点词典、8 子区域世界地图底图与离线 WDI GDP 面板，\n",
     "   一档解锁全部 37 项建模、Word 三线表、世界地图、前沿分析、健康不平等、Das Gupta 分解、\n",
     "   APC/BAPC/ARIMA 预测、QCI/MPR/CFI、CPAF 风险网络、去死因寿命表与 VLW 经济损失功能。\n",
@@ -103,7 +103,7 @@ show_easyMedGBD_functions <- function(
         cat(sprintf("  %-26s [%-6s] %s\n", paste0(sub$func[i], "()"), sub$tier[i], sub$description[i]))
       }
     }
-    cat("\n获取完整版（纯本地离线永久授权）-> 工作微信：yuexin554839\n\n")
+    cat("\n获取完整正式版（单档永久授权）-> 工作微信：yuexin554839\n\n")
   }
   invisible(df)
 }

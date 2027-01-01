@@ -3,7 +3,7 @@
   stop(
     fn_name, "() [", desc, "] 属于 easyMedGBD 完整正式版功能。\n",
     "当前安装的是 GitHub 免费社区体验版（支持 data(gbd_demo_data)、read_gbd() 与 gbd_filter()）。\n",
-    "easyMedGBD 正式版采用统一单档纯本地离线 Ed25519 永久授权（无需联网，内置全部 2023/2021 SDI 与世界地图底图）。\n",
+    "easyMedGBD 正式版采用统一单档永久全功能授权（内置全部 2023/2021 SDI、标准人口权重与世界地图底图）。\n",
     "获取完整正式版请联系工作微信：yuexin554839 | 查看全部 37 项函数：show_easyMedGBD_functions()",
     call. = FALSE
   )
