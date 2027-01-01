@@ -1,0 +1,28 @@
+Package: easyMedGBD
+Type: Package
+Title: IHME Global Burden of Disease (GBD 2023 / 2021) Workbench in R (Community Preview)
+Version: 1.0.0
+Authors@R: person(given = "Shaoxiang", family = "Huang",
+                  email = "huangshaoxiang123@users.noreply.github.com",
+                  role = c("aut", "cre"))
+Description: Community Preview Edition of easyMedGBD, a standalone R workbench
+    for IHME Global Burden of Disease (GBD 2023 and GBD 2021) epidemiological
+    modeling, Word three-line Table 1 generation, and SCI visualization. This
+    open preview ships synthetic GBD demo data (gbd_demo_data), multi-file GBD
+    ingestion & geographic splitting (read_gbd), interactive/programmatic
+    filtering (gbd_filter), and the full 37-function catalog. Full modeling
+    (204-country 8-subregion maps, SDI correlation, DEA frontier, SII/RII
+    inequality, Das Gupta decomposition, Joinpoint/APC/ARIMA/BAPC forecasts,
+    QCI/MPR/CFI, CPAF risk networks, cause-deleted life tables, Arriaga
+    decomposition, and WDI VLW welfare loss) is provided in the Full Edition.
+URL: https://github.com/huangshaoxiang123/easyMedGBD
+BugReports: https://github.com/huangshaoxiang123/easyMedGBD/issues
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.2
+Roxygen: list(markdown = TRUE)
+Date: 2027-01-01
+Depends: R (>= 4.1.0)
+Imports: data.table, utils
+NeedsCompilation: no

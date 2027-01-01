@@ -1,0 +1,8 @@
+^README\.md$
+^CHANGELOG\.md$
+^assets$
+^docs$
+^examples$
+^\.git$
+^\.gitignore$
+^\.DS_Store$
